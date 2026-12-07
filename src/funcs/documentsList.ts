@@ -109,7 +109,7 @@ async function $do(
 
   const query = encodeFormQuery({
     "cursor": payload?.cursor,
-    "filter": payload?.filter,
+    "filters": payload?.filter,
     "page_size": payload?.page_size,
   });
 
